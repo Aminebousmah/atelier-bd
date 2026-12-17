@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atelier BD</title>
+<meta name="description" content="Apprendre à dessiner pour faire de la bande dessinée en 56 jours : une leçon par jour, exercices chronométrés sur papier, auto-évaluation et série de jours.">
+<meta name="theme-color" content="#ffcc2e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Atelier BD">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"><p class="band">Chargement de l’atelier…</p></div>
+<nav class="bn" id="nav">
+  <a href="#home" data-r="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg>Accueil</a>
+  <a href="#path" data-r="path"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="12" r="2.5"/><circle cx="6" cy="19" r="2.5"/><path d="M8 4h6a4 4 0 0 1 0 8h-4a3 3 0 0 0 0 6h-1v-2h1a1 1 0 0 0 0-2h4a6 6 0 0 0 0-12H8z" opacity=".6"/></svg>Parcours</a>
+  <a href="#libre" data-r="libre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg>Révisions</a>
+  <a href="#carnet" data-r="carnet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h11a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm2 4v2h8V6zm0 4v2h8v-2zm0 4v2h5v-2z"/></svg>Carnet</a>
+</nav>
+<div id="md" class="md" hidden><div class="mc" role="dialog" aria-modal="true" aria-labelledby="mdt"><h2 id="mdt">Bravo !</h2><div id="mdb"></div><p><button class="big" id="mdok">Voir le parcours</button></p></div></div>
+<script src="app.js"></script>
+</body>
+</html>
